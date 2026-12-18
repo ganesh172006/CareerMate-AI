@@ -1,0 +1,14 @@
+CAREERMATE AI — WINDOWS SETUP
+
+1. Install Python 3.10 or newer. During installation, enable “Add Python to PATH”.
+2. Extract CareerMate_AI_Phase2.zip.
+3. Open Command Prompt in the extracted folder.
+4. Install packages:
+   python -m pip install -r requirements.txt
+5. Start the local server:
+   python -m uvicorn backend.app:app --reload --port 8000
+6. Open this address in your browser:
+   http://127.0.0.1:8000
+7. Stop the server with Ctrl+C.
+
+No Node.js, API key or separate frontend server is needed. Package installation may require internet if dependencies are not already installed; application runtime is local.
